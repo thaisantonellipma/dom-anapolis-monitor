@@ -1144,7 +1144,7 @@
   "atos": 35,
   "pessoal": 1,
   "alta": 1,
-  "media": 17,
+  "media": 18,
   "valor_citado": 5113935.95,
   "alertas_dia": []
  },
@@ -1329,6 +1329,18 @@
   "alta": 3,
   "media": 5,
   "valor_citado": 42079149.31,
+  "alertas_dia": []
+ },
+ "2026-12-01": {
+  "data": "2026-12-01",
+  "edicoes": [
+   "4.081 (Diário Oficial)"
+  ],
+  "atos": 67,
+  "pessoal": 2,
+  "alta": 2,
+  "media": 12,
+  "valor_citado": 9480081.040000001,
   "alertas_dia": []
  }
 }
