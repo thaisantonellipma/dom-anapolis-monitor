@@ -1342,5 +1342,17 @@
   "media": 12,
   "valor_citado": 9480081.040000001,
   "alertas_dia": []
+ },
+ "2026-12-02": {
+  "data": "2026-12-02",
+  "edicoes": [
+   "4.082 (Diário Oficial)"
+  ],
+  "atos": 25,
+  "pessoal": 2,
+  "alta": 1,
+  "media": 4,
+  "valor_citado": 6762736.43,
+  "alertas_dia": []
  }
 }
