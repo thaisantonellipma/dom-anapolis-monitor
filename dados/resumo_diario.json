@@ -1354,5 +1354,17 @@
   "media": 4,
   "valor_citado": 6762736.43,
   "alertas_dia": []
+ },
+ "2026-12-03": {
+  "data": "2026-12-03",
+  "edicoes": [
+   "4.083 (Diário Oficial)"
+  ],
+  "atos": 94,
+  "pessoal": 5,
+  "alta": 0,
+  "media": 9,
+  "valor_citado": 1200949.71,
+  "alertas_dia": []
  }
 }
