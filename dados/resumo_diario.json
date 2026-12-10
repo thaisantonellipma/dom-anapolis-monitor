@@ -1193,7 +1193,7 @@
   "atos": 114,
   "pessoal": 3,
   "alta": 2,
-  "media": 36,
+  "media": 47,
   "valor_citado": 16897479.65,
   "alertas_dia": []
  },
@@ -1339,7 +1339,7 @@
   "atos": 67,
   "pessoal": 2,
   "alta": 2,
-  "media": 12,
+  "media": 14,
   "valor_citado": 9480081.040000001,
   "alertas_dia": []
  },
@@ -1351,7 +1351,7 @@
   "atos": 25,
   "pessoal": 2,
   "alta": 1,
-  "media": 4,
+  "media": 5,
   "valor_citado": 6762736.43,
   "alertas_dia": []
  },
@@ -1409,5 +1409,17 @@
     "motivo": "3 sindicâncias, processos disciplinares ou decisões de controle publicados no mesmo dia"
    }
   ]
+ },
+ "2026-12-09": {
+  "data": "2026-12-09",
+  "edicoes": [
+   "4.087 (Diário Oficial)"
+  ],
+  "atos": 98,
+  "pessoal": 6,
+  "alta": 2,
+  "media": 14,
+  "valor_citado": 4821162.29,
+  "alertas_dia": []
  }
 }
