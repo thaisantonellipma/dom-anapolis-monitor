@@ -1421,5 +1421,18 @@
   "media": 14,
   "valor_citado": 4821162.29,
   "alertas_dia": []
+ },
+ "2026-12-10": {
+  "data": "2026-12-10",
+  "edicoes": [
+   "4.088 (Diário Oficial)",
+   "4.088 (Edição Suplementar)"
+  ],
+  "atos": 15,
+  "pessoal": 0,
+  "alta": 2,
+  "media": 6,
+  "valor_citado": 331113.57,
+  "alertas_dia": []
  }
 }
