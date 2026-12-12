@@ -1298,5 +1298,25 @@
   "codigo_icp": "202612106231",
   "url_pdf": "https://diariooficial.s3.us-east-2.amazonaws.com/cliente/pf_anapolis/27754/z4Ce5rf9kCkmapGTqyNAfQxMIFwnqFjdEOfleclx.pdf",
   "bytes": 406728
+ },
+ {
+  "id": 26500,
+  "numero": "4.089",
+  "data": "2026-12-11",
+  "tipo": "Diário Oficial",
+  "situacao": "Publicado",
+  "codigo_icp": "202612115808",
+  "url_pdf": "https://diariooficial.s3.us-east-2.amazonaws.com/cliente/pf_anapolis/27787/5GH2uTSeVxUKQP1NYuDvSinWonFRXJO8CQp6CHiP.pdf",
+  "bytes": 558092
+ },
+ {
+  "id": 26599,
+  "numero": "4.089",
+  "data": "2026-12-11",
+  "tipo": "Edição Suplementar",
+  "situacao": "Publicado",
+  "codigo_icp": "202612118140",
+  "url_pdf": "https://diariooficial.s3.us-east-2.amazonaws.com/cliente/pf_anapolis/27788/H9QP1Sp2mkaduDU9k3JRpJC0mkzuueiJqdMbWxca.pdf",
+  "bytes": 390677
  }
 ]
