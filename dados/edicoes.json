@@ -1338,5 +1338,15 @@
   "codigo_icp": "202612143341",
   "url_pdf": "https://diariooficial.s3.us-east-2.amazonaws.com/cliente/pf_anapolis/27821/d82ghFdmLvdgbjghXP8gGd9IwZIPfMRNCpLb3FEk.pdf",
   "bytes": 438490
+ },
+ {
+  "id": 26632,
+  "numero": "4.091",
+  "data": "2026-12-15",
+  "tipo": "Diário Oficial",
+  "situacao": "Publicado",
+  "codigo_icp": "202612159171",
+  "url_pdf": "https://diariooficial.s3.us-east-2.amazonaws.com/cliente/pf_anapolis/27853/EUVJBOFb9gc4fJZOXgZ17gkfaOY7ARbdsLgBadjr.pdf",
+  "bytes": 535139
  }
 ]
