@@ -1,0 +1,50 @@
+name: Varredura do SAPL da Câmara
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 08:00 em Brasília
+  workflow_dispatch:
+    inputs:
+      ano_inicial:
+        description: "Ano inicial (AAAA). Vazio = ano corrente. Use 2025 para trazer o início da legislatura."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: varredura-sapl
+  cancel-in-progress: false
+
+jobs:
+  sapl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testar acesso ao SAPL
+        run: |
+          code=$(curl -sS -m 30 -o /dev/null -w '%{http_code}' "https://sapl.anapolis.go.leg.br/api/parlamentares/legislatura/?format=json" || echo falha)
+          echo "SAPL api=$code" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$code" = "200" ]
+      - name: Coletar matérias e sessões
+        run: |
+          ANO="${{ github.event.inputs.ano_inicial }}"
+          if [ -n "$ANO" ]; then python scripts/sapl_coletar.py "$ANO"; else python scripts/sapl_coletar.py; fi
+      - name: Resumo do que é novo
+        run: |
+          python - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          d = json.load(open("dados/sapl/novos_ultima_execucao.json", encoding="utf-8"))
+          print(f"## SAPL: {len(d['materias_novas'])} matérias novas, {len(d['materias_alteradas'])} alteradas, {len(d['sessoes_novas'])} sessões novas")
+          for m in d["materias_novas"][:40]:
+              print(f"- {m['titulo']} ({', '.join(m['autores'])}): {m['ementa'][:140]}")
+          EOF
+      - name: Salvar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/sapl
+          git commit -m "Varredura do SAPL $(date -u +%F\ %H:%M) UTC" || echo "sem mudanças"
+          git pull --rebase -q origin main || true
+          git push
