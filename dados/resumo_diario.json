@@ -1350,8 +1350,8 @@
   ],
   "atos": 25,
   "pessoal": 2,
-  "alta": 1,
-  "media": 5,
+  "alta": 2,
+  "media": 4,
   "valor_citado": 6762736.43,
   "alertas_dia": []
  },
@@ -1506,8 +1506,8 @@
   ],
   "atos": 45,
   "pessoal": 11,
-  "alta": 3,
-  "media": 16,
+  "alta": 4,
+  "media": 15,
   "valor_citado": 465211.1,
   "alertas_dia": [
    {

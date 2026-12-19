@@ -11,6 +11,7 @@
  "contratacao_direta": "dispensa de licita|inexigibilidade|contratacao emergencial|emergencia|calamidade|credenciamento",
  "aditivo": "termo aditivo|apostilamento|prorrogacao|reajuste|repactuacao|reequilibrio",
  "cancelamento": "cancelamento|revogacao|anulacao|suspensao|fracassad|deserta",
+ "titular_pasta": "(?:exonera\\w*|nomei\\w*|nomear|designa\\w*)[^.]{0,200}?cargo (?:em comissao )?de secretari[oa] municipal",
  "cargo_estrategico": "(nomear|nomeia|designa|designar|exonera|exonerar)[^.]{0,220}?(cargo de|funcao de|na funcao|para exercer o cargo)[^.]{0,60}?\\b(secretari[oa]|subsecretari[oa]|superintendente|gerente|controlador[a]?|procurador[a]?[- ]geral|chefe de gabinete|diretor[a]?[- ]presidente|presidente|diretor[a]?(?! (?:de |da |do )?(?:escola|unidade escolar|cmei|centro municipal de educacao infantil)))",
  "temporario": "contratacao temporaria|processo seletivo simplificado|excepcional interesse publico|contrato temporario",
  "pessoal_movimento": "\\b(nomeia|nomear|exonera|exonerar|designa|designar|remaneja)\\b",

@@ -40,6 +40,8 @@ def avalia(a, cfg):
     movimento = a["classe"] in ("Portaria", "Decreto") and bool(re.search(cfg["pessoal_movimento"], ementa))
     if movimento and re.search(cfg["cargo_estrategico"], ementa):
         add("Cargo estratégico", "MEDIA", "Nomeação, designação ou exoneração em cargo de direção (secretário até gerente)")
+    if movimento and re.search(cfg["titular_pasta"], ementa):
+        add("Titular de pasta", "ALTA", "Nomeação ou exoneração de secretário(a) municipal (titular de pasta)")
     if movimento and re.search(cfg["gabinete_orgao"], a["orgao"]):
         add("Gabinete do Prefeito", "MEDIA", "Movimentação de pessoal vinculada ao Gabinete (todas são monitoradas)")
     if re.search(cfg["temporario"], t):
