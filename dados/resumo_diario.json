@@ -1528,5 +1528,17 @@
   "media": 6,
   "valor_citado": 1519749.48,
   "alertas_dia": []
+ },
+ "2026-12-22": {
+  "data": "2026-12-22",
+  "edicoes": [
+   "4.096 (Edição Especial)"
+  ],
+  "atos": 4,
+  "pessoal": 3,
+  "alta": 0,
+  "media": 3,
+  "valor_citado": 0,
+  "alertas_dia": []
  }
 }
