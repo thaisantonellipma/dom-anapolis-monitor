@@ -1532,13 +1532,15 @@
  "2026-12-22": {
   "data": "2026-12-22",
   "edicoes": [
-   "4.096 (Edição Especial)"
+   "4.096 (Edição Especial)",
+   "4.097 (Diário Oficial)",
+   "4.098 (Edição Suplementar)"
   ],
-  "atos": 4,
-  "pessoal": 3,
-  "alta": 0,
-  "media": 3,
-  "valor_citado": 0,
+  "atos": 32,
+  "pessoal": 7,
+  "alta": 1,
+  "media": 11,
+  "valor_citado": 754083.96,
   "alertas_dia": []
  }
 }
