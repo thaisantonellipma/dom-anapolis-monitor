@@ -1555,5 +1555,17 @@
   "media": 8,
   "valor_citado": 25000.0,
   "alertas_dia": []
+ },
+ "2026-12-25": {
+  "data": "2026-12-25",
+  "edicoes": [
+   "4.100 (Edição Extraordinária)"
+  ],
+  "atos": 2,
+  "pessoal": 2,
+  "alta": 0,
+  "media": 2,
+  "valor_citado": 0,
+  "alertas_dia": []
  }
 }
