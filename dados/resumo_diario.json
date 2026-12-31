@@ -1591,5 +1591,23 @@
   "media": 4,
   "valor_citado": 30781654.080000002,
   "alertas_dia": []
+ },
+ "2026-12-30": {
+  "data": "2026-12-30",
+  "edicoes": [
+   "4.103 (Diário Oficial)"
+  ],
+  "atos": 32,
+  "pessoal": 2,
+  "alta": 7,
+  "media": 9,
+  "valor_citado": 60828187.43,
+  "alertas_dia": [
+   {
+    "regra": "Controle em lote",
+    "sev": "ALTA",
+    "motivo": "3 sindicâncias, processos disciplinares ou decisões de controle publicados no mesmo dia"
+   }
+  ]
  }
 }
