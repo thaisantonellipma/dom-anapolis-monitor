@@ -1498,5 +1498,15 @@
   "codigo_icp": "202612305102",
   "url_pdf": "https://diariooficial.s3.us-east-2.amazonaws.com/cliente/pf_anapolis/28381/rnKPdXG4R1azlCnxWukj7oPqYX7RWgfoALhid4Lv.pdf",
   "bytes": 509363
+ },
+ {
+  "id": 27226,
+  "numero": "4.104",
+  "data": "2026-12-31",
+  "tipo": "Edição Extraordinária",
+  "situacao": "Publicado",
+  "codigo_icp": "202612316778",
+  "url_pdf": "https://diariooficial.s3.us-east-2.amazonaws.com/cliente/pf_anapolis/28414/HBuPSUxsRiOtfpv7vwLYrvci59VMaoR3SBiHgNsP.pdf",
+  "bytes": 452713
  }
 ]

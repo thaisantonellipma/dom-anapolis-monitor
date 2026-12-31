@@ -1609,5 +1609,17 @@
     "motivo": "3 sindicâncias, processos disciplinares ou decisões de controle publicados no mesmo dia"
    }
   ]
+ },
+ "2026-12-31": {
+  "data": "2026-12-31",
+  "edicoes": [
+   "4.104 (Edição Extraordinária)"
+  ],
+  "atos": 9,
+  "pessoal": 1,
+  "alta": 2,
+  "media": 1,
+  "valor_citado": 3137976700.0,
+  "alertas_dia": []
  }
 }
