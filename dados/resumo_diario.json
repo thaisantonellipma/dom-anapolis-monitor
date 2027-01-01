@@ -1613,9 +1613,10 @@
  "2026-12-31": {
   "data": "2026-12-31",
   "edicoes": [
-   "4.104 (Edição Extraordinária)"
+   "4.104 (Edição Extraordinária)",
+   "4.105 (Edição Extraordinária)"
   ],
-  "atos": 9,
+  "atos": 11,
   "pessoal": 1,
   "alta": 2,
   "media": 1,
